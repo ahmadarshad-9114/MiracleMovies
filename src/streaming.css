@@ -1,0 +1,283 @@
+/* Shared glass selections. Keep the video outside any live backdrop filters. */
+.anime-formats,
+.server-switch,
+.audio-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--sheen), #ffffff06;
+  box-shadow: var(--glass-shadow);
+}
+.anime-formats {
+  margin-right: auto;
+}
+.episode-range {
+  margin-bottom: 12px;
+}
+.anime-formats button,
+.server-switch button,
+.audio-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+  min-height: 36px;
+  padding: 0 18px;
+  border-radius: 99px;
+  color: #d2d3db;
+  white-space: nowrap;
+}
+.anime-formats button:hover,
+.server-switch button:hover,
+.audio-switch:hover,
+.audio-switch[aria-expanded='true'] {
+  color: white;
+  background-color: #ffffff13;
+}
+.anime-formats button[aria-pressed='true'],
+.server-switch button[aria-pressed='true'] {
+  color: #fff;
+  background: linear-gradient(160deg, #ffffff39, #ffffff15);
+  box-shadow:
+    var(--rim),
+    0 2px 5px #0003;
+}
+.server-switch button[aria-pressed='true']:before {
+  content: '';
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  background: #ff3f56;
+  box-shadow: 0 0 8px #ff2646a6;
+}
+.cinema:has(.playbar) .video {
+  max-height: calc(90dvh - 148px);
+}
+.playbar,
+.stream-controls,
+.server-caption,
+.audio-heading,
+.audio-menu button {
+  display: flex;
+  align-items: center;
+}
+.playbar {
+  position: relative;
+  gap: 20px;
+  padding: 16px 22px;
+  border-top: 1px solid #ffffff0e;
+  background: radial-gradient(ellipse 54% 150% at 12% 110%, #8c274824, transparent);
+}
+.stream-controls {
+  gap: 12px;
+  flex-shrink: 0;
+}
+.server-caption {
+  gap: 8px;
+  color: #c3c3ce;
+  font-weight: 550;
+  font-size: 13px;
+}
+.server-switch button {
+  padding-inline: 15px;
+}
+.audio-switch {
+  min-height: 44px;
+  color: white;
+  gap: 10px;
+  padding-inline: 16px;
+}
+.audio-switch span,
+.playbar .player-foot b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.audio-switch span {
+  max-width: 9em;
+}
+.audio-switch svg:last-child {
+  color: #c7c8d3;
+}
+.audio-switch[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+.playbar .player-foot {
+  min-width: 0;
+  padding: 0;
+  margin-left: auto;
+  color: #dedee5;
+}
+.playbar .player-foot b {
+  font-weight: 550;
+}
+.audio-menu {
+  position: absolute;
+  z-index: 3;
+  left: 304px;
+  bottom: calc(100% - 4px);
+  width: min(320px, calc(100% - 24px));
+  max-height: min(380px, 60dvh);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+  border-radius: 21px;
+  padding: 10px;
+  color: white;
+  background: var(--sheen), #10111af7;
+  box-shadow:
+    var(--rim),
+    0 12px 35px #0006;
+}
+.audio-heading {
+  justify-content: space-between;
+  padding: 0 2px 5px 12px;
+}
+.audio-menu p {
+  padding: 4px 12px 12px;
+  font-size: 13px;
+  color: #d6d7e0;
+  line-height: 1.55;
+}
+.audio-menu h3 {
+  font-size: 13px;
+  color: #cacbd4;
+  border-top: 1px solid #ffffff20;
+  margin: 7px 0;
+  padding: 14px 12px 0;
+}
+.audio-menu button {
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 13px;
+  padding: 10px 12px;
+  min-height: 42px;
+  font-size: 14px;
+  font-weight: 550;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.audio-heading button {
+  min-height: 34px;
+  width: 34px;
+  padding: 0;
+  justify-content: center;
+  color: #d6d6e3;
+}
+.audio-menu button:hover {
+  background: #ffffff13;
+}
+.audio-menu button[aria-pressed='true'] {
+  background: #ffffff1a;
+  box-shadow: inset 0 0 0 1px #ffffff16;
+}
+.audio-menu button[aria-pressed='true'] svg {
+  color: #ff4a60;
+  stroke-width: 2.5;
+}
+.audio-menu .try-rift {
+  justify-content: center;
+  background: #eb1936;
+  box-shadow: var(--rim);
+}
+footer > div {
+  flex-wrap: wrap;
+}
+@media (min-width: 881px) and (max-width: 1010px) {
+  nav > a,
+  nav button {
+    padding-inline: 1vw;
+  }
+}
+@media (max-width: 880px) {
+  nav.expanded {
+    overflow-y: auto;
+    max-height: calc(100dvh - var(--top) - 10px);
+    isolation: isolate;
+  }
+  .server-caption {
+    display: none;
+  }
+  .audio-menu {
+    left: 196px;
+  }
+}
+@media (max-width: 700px) {
+  .anime-formats {
+    width: 100%;
+  }
+  .anime-formats button {
+    flex: 1;
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .playbar {
+    display: block;
+    padding: 12px;
+  }
+  .stream-controls {
+    gap: 8px;
+  }
+  .server-switch {
+    flex-shrink: 0;
+  }
+  .server-switch button,
+  .audio-switch {
+    font-size: 13px;
+    padding-inline: clamp(10px, 3.6vw, 16px);
+  }
+  .audio-switch {
+    flex: 1;
+    min-width: 0;
+    padding-inline: 10px;
+    gap: 6px;
+  }
+  .playbar .player-foot {
+    margin-top: 12px;
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+  .audio-menu {
+    bottom: 100%;
+    left: auto;
+    right: 12px;
+    max-height: min(225px, 60vw, calc(90dvh - 108px));
+  }
+  .cinema:has(.playbar) .video {
+    max-height: calc(92dvh - 168px);
+  }
+}
+@media (max-width: 700px) and (min-height: 610px) and (orientation: portrait) {
+  .stream-controls {
+    flex-wrap: wrap;
+  }
+  .audio-menu {
+    position: static;
+    width: 100%;
+    flex: 1 0 100%;
+    max-height: clamp(150px, calc(90dvh - 56.25vw - 185px), 335px);
+  }
+}
+@media (max-height: 460px) and (orientation: landscape) {
+  .cinema .player-top {
+    height: 48px;
+  }
+  .cinema button.close {
+    top: 5px;
+  }
+  .playbar {
+    padding-block: 8px;
+  }
+  .cinema:has(.playbar) .video {
+    min-height: 100px;
+    max-height: calc(90dvh - 140px);
+  }
+  .audio-menu {
+    max-height: calc(90dvh - 110px);
+  }
+}

@@ -1,0 +1,1607 @@
+[
+  {
+    "id": 693134,
+    "type": "movie",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "rating": 8.4,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Action"
+    ],
+    "description": "Paul Atreides unites with Chani and the Fremen on a path of revenge against the conspirators who destroyed his family.",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson"
+    ],
+    "director": "Denis Villeneuve",
+    "runtime": 166,
+    "certificate": "PG-13",
+    "poster": "/art/15239678-poster.webp",
+    "backdrop": "/art/15239678-background.webp",
+    "logo": "/art/15239678-logo.webp",
+    "trailer": "Way9Dexny3w",
+    "imdbId": "tt15239678"
+  },
+  {
+    "id": 911430,
+    "type": "movie",
+    "title": "F1: The Movie",
+    "year": 2025,
+    "rating": 7.6,
+    "genres": [
+      "Action",
+      "Drama",
+      "Sport"
+    ],
+    "description": "A veteran driver returns to Formula 1 to save a struggling team. First, he and a fearless rookie must learn to share the track.",
+    "cast": [
+      "Brad Pitt",
+      "Damson Idris",
+      "Javier Bardem"
+    ],
+    "director": "Joseph Kosinski",
+    "runtime": 156,
+    "certificate": "PG-13",
+    "poster": "/art/16311594-poster.webp",
+    "backdrop": "/art/16311594-background.webp",
+    "logo": "/art/16311594-logo.webp",
+    "trailer": "8yh9BPUBbbQ",
+    "imdbId": "tt16311594"
+  },
+  {
+    "id": 66732,
+    "type": "tv",
+    "title": "Stranger Things",
+    "year": 2016,
+    "rating": 8.6,
+    "genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Drama",
+      "Horror"
+    ],
+    "description": "A boy vanishes from a small Indiana town. The friends searching for him find a girl with extraordinary powers and a door into another world.",
+    "cast": [
+      "Millie Bobby Brown",
+      "Finn Wolfhard",
+      "Winona Ryder"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "certificate": "TV-14",
+    "poster": "/art/4574334-poster.webp",
+    "backdrop": "/art/4574334-background.webp",
+    "logo": "/art/4574334-logo.webp",
+    "trailer": "b9EkMc79ZSU"
+  },
+  {
+    "id": 100088,
+    "type": "tv",
+    "title": "The Last of Us",
+    "year": 2023,
+    "rating": 8.4,
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "description": "A smuggler reluctantly escorts a teenager across a fractured America. The secret she carries could change the future of humanity.",
+    "cast": [
+      "Bella Ramsey",
+      "Pedro Pascal",
+      "Gabriel Luna"
+    ],
+    "seasons": [
+      1,
+      2
+    ],
+    "certificate": "TV-MA",
+    "poster": "/art/3581920-poster.webp",
+    "backdrop": "/art/3581920-background.webp",
+    "logo": "/art/3581920-logo.webp",
+    "trailer": "uLtkt8BonwM"
+  },
+  {
+    "id": 872585,
+    "type": "movie",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "rating": 8.2,
+    "genres": [
+      "Drama",
+      "History",
+      "Biography"
+    ],
+    "description": "A race to build an atomic bomb puts physicist J. Robert Oppenheimer at the center of a decision that will haunt him for the rest of his life.",
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon"
+    ],
+    "director": "Christopher Nolan",
+    "runtime": 181,
+    "certificate": "R",
+    "poster": "/art/15398776-poster.webp",
+    "backdrop": "/art/15398776-background.webp",
+    "trailer": "uYPbbksJxIg",
+    "imdbId": "tt15398776"
+  },
+  {
+    "id": 157336,
+    "type": "movie",
+    "title": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "With Earth's crops failing, a former pilot leaves his children behind to search for a new home on the far side of a wormhole.",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain"
+    ],
+    "director": "Christopher Nolan",
+    "runtime": 169,
+    "certificate": "PG-13",
+    "poster": "/art/0816692-poster.webp",
+    "backdrop": "/art/0816692-background.webp",
+    "logo": "/art/0816692-logo.webp",
+    "trailer": "zSWdZVtXT7E",
+    "imdbId": "tt0816692"
+  },
+  {
+    "id": 414906,
+    "type": "movie",
+    "title": "The Batman",
+    "year": 2022,
+    "rating": 7.8,
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery"
+    ],
+    "description": "A masked killer leaves a trail of riddles across Gotham, drawing Batman into a conspiracy that reaches back into his family history.",
+    "cast": [
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Jeffrey Wright"
+    ],
+    "director": "Matt Reeves",
+    "runtime": 177,
+    "certificate": "PG-13",
+    "poster": "/art/1877830-poster.webp",
+    "backdrop": "/art/1877830-background.webp",
+    "logo": "/art/1877830-logo.webp",
+    "trailer": "mqqft2x_Aa4",
+    "imdbId": "tt1877830"
+  },
+  {
+    "id": 106379,
+    "type": "tv",
+    "title": "Fallout",
+    "year": 2024,
+    "rating": 8.3,
+    "genres": [
+      "Sci-Fi",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Two centuries after a nuclear war, a sheltered vault dweller ventures into the California wasteland in search of her father.",
+    "cast": [
+      "Ella Purnell",
+      "Aaron Moten",
+      "Walton Goggins"
+    ],
+    "seasons": [
+      1,
+      2
+    ],
+    "poster": "/art/12637874-poster.webp",
+    "backdrop": "/art/12637874-background.webp",
+    "trailer": "7h8zJHywjAw"
+  },
+  {
+    "id": 533535,
+    "type": "movie",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "rating": 7.5,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "description": "To save the people he loves, Deadpool needs a partner. The Wolverine he tracks down would much rather be left alone.",
+    "cast": [
+      "Ryan Reynolds",
+      "Hugh Jackman",
+      "Emma Corrin"
+    ],
+    "director": "Shawn Levy",
+    "runtime": 128,
+    "poster": "/art/6263850-poster.webp",
+    "backdrop": "/art/6263850-background.webp",
+    "trailer": "Idh8n5XuYIA",
+    "imdbId": "tt6263850"
+  },
+  {
+    "id": 83533,
+    "type": "movie",
+    "title": "Avatar: Fire and Ash",
+    "year": 2025,
+    "rating": 7.2,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "Grief pulls the Sully family in different directions as they encounter a formidable Na’vi clan in the volcanic regions of Pandora.",
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver"
+    ],
+    "director": "James Cameron",
+    "runtime": 198,
+    "poster": "/art/1757678-poster.webp",
+    "backdrop": "/art/1757678-background.webp",
+    "trailer": "Ma1x7ikpid8",
+    "imdbId": "tt1757678"
+  },
+  {
+    "id": 119051,
+    "type": "tv",
+    "title": "Wednesday",
+    "year": 2022,
+    "rating": 8,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Fantasy"
+    ],
+    "description": "At Nevermore Academy, Wednesday Addams puts her emerging psychic abilities to work investigating a series of murders.",
+    "cast": [
+      "Jenna Ortega",
+      "Emma Myers",
+      "Hunter Doohan"
+    ],
+    "seasons": [
+      1,
+      2
+    ],
+    "poster": "/art/13443470-poster.webp",
+    "backdrop": "/art/13443470-background.webp",
+    "trailer": "Di310WS8zLk"
+  },
+  {
+    "id": 76479,
+    "type": "tv",
+    "title": "The Boys",
+    "year": 2019,
+    "rating": 8.5,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "description": "A grieving young man joins a group of vigilantes determined to expose what the world's most adored superheroes do in private.",
+    "cast": [
+      "Karl Urban",
+      "Jack Quaid",
+      "Antony Starr"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "poster": "/art/1190634-poster.webp",
+    "backdrop": "/art/1190634-background.webp",
+    "trailer": "tcrNsIaQkb4"
+  },
+  {
+    "id": 569094,
+    "type": "movie",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "rating": 8.5,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Miles Morales crosses into a universe of Spider-People, where saving someone he loves could put every other world at risk.",
+    "cast": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Brian Tyree Henry"
+    ],
+    "director": "Joaquim Dos Santos",
+    "runtime": 140,
+    "poster": "/art/9362722-poster.webp",
+    "backdrop": "/art/9362722-background.webp",
+    "trailer": "shW9i6k8cB0",
+    "imdbId": "tt9362722"
+  },
+  {
+    "id": 93405,
+    "type": "tv",
+    "title": "Squid Game",
+    "year": 2021,
+    "rating": 7.9,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "Hundreds of strangers accept an invitation to play a series of childhood games. Only the winner will get to spend the prize money.",
+    "cast": [
+      "Lee Jung-jae",
+      "Wi Ha-joon",
+      "Jeon Young-soo"
+    ],
+    "seasons": [
+      1,
+      2,
+      3
+    ],
+    "poster": "/art/10919420-poster.webp",
+    "backdrop": "/art/10919420-background.webp",
+    "trailer": "oqxAJKy0ii4"
+  },
+  {
+    "id": 575265,
+    "type": "movie",
+    "title": "Mission: Impossible - The Final Reckoning",
+    "year": 2025,
+    "rating": 7.1,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "description": "Ethan Hunt and his team race to reach a sunken submarine before a rogue intelligence can turn the world's weapons against it.",
+    "cast": [
+      "Tom Cruise",
+      "Hayley Atwell",
+      "Ving Rhames"
+    ],
+    "director": "Christopher McQuarrie",
+    "runtime": 170,
+    "poster": "/art/9603208-poster.webp",
+    "backdrop": "/art/9603208-background.webp",
+    "trailer": "fsQgc9pCyDU",
+    "imdbId": "tt9603208"
+  },
+  {
+    "id": 617126,
+    "type": "movie",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "rating": 6.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "On a retro-futuristic Earth, four astronauts turned heroes face a cosmic visitor who consumes entire planets.",
+    "cast": [
+      "Pedro Pascal",
+      "Vanessa Kirby",
+      "Ebon Moss-Bachrach"
+    ],
+    "director": "Matt Shakman",
+    "runtime": 115,
+    "poster": "/art/10676052-poster.webp",
+    "backdrop": "/art/10676052-background.webp",
+    "trailer": "18QQWa5MEcs",
+    "imdbId": "tt10676052"
+  },
+  {
+    "id": 800788,
+    "type": "movie",
+    "title": "Superman",
+    "year": 2025,
+    "rating": 7,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "A young Superman tries to live up to the values of his Kansas parents as a powerful rival turns the public against him.",
+    "cast": [
+      "David Corenswet",
+      "Rachel Brosnahan",
+      "Nicholas Hoult"
+    ],
+    "director": "James Gunn",
+    "runtime": 129,
+    "poster": "/art/5950044-poster.webp",
+    "backdrop": "/art/5950044-background.webp",
+    "trailer": "Ox8ZLF6cGM0",
+    "imdbId": "tt5950044"
+  },
+  {
+    "id": 94997,
+    "type": "tv",
+    "title": "House of the Dragon",
+    "year": 2022,
+    "rating": 8.2,
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Action"
+    ],
+    "description": "A royal succession dispute divides House Targaryen, sending rival factions and their dragons into a fight for the Iron Throne.",
+    "cast": [
+      "Matt Smith",
+      "Emma D&apos;Arcy",
+      "Olivia Cooke"
+    ],
+    "seasons": [
+      1,
+      2,
+      3
+    ],
+    "poster": "/art/11198330-poster.webp",
+    "backdrop": "/art/11198330-background.webp",
+    "trailer": "DotnJ7tTA34"
+  },
+  {
+    "id": 95396,
+    "type": "tv",
+    "title": "Severance",
+    "year": 2022,
+    "rating": 8.6,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "description": "Mark leads a team whose memories are surgically divided between work and home. An encounter outside the office begins to unravel both lives.",
+    "cast": [
+      "Adam Scott",
+      "Britt Lower",
+      "Zach Cherry"
+    ],
+    "seasons": [
+      1,
+      2
+    ],
+    "poster": "/art/11280740-poster.webp",
+    "backdrop": "/art/11280740-background.webp",
+    "trailer": "xEQP4VVuyrY"
+  },
+  {
+    "id": 1399,
+    "type": "tv",
+    "title": "Game of Thrones",
+    "year": 2011,
+    "rating": 9.2,
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "description": "Noble families compete to rule Westeros as an ancient danger awakens beyond the northern wall.",
+    "cast": [
+      "Emilia Clarke",
+      "Peter Dinklage",
+      "Kit Harington"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "poster": "/art/0944947-poster.webp",
+    "backdrop": "/art/0944947-background.webp",
+    "trailer": "KPLWWIOCOOQ"
+  },
+  {
+    "id": 1396,
+    "type": "tv",
+    "title": "Breaking Bad",
+    "year": 2008,
+    "rating": 9.5,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "description": "A chemistry teacher facing a terminal diagnosis joins a former student in a criminal enterprise that quickly outgrows his plans.",
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Anna Gunn"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "poster": "/art/0903747-poster.webp",
+    "backdrop": "/art/0903747-background.webp",
+    "trailer": "HhesaQXLuRY"
+  },
+  {
+    "id": 60574,
+    "type": "tv",
+    "title": "Peaky Blinders",
+    "year": 2013,
+    "rating": 8.7,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "description": "In postwar Birmingham, Tommy Shelby sets his sights on expanding the family betting business far beyond the streets he controls.",
+    "cast": [
+      "Cillian Murphy",
+      "Paul Anderson",
+      "Sophie Rundle"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "poster": "/art/2442560-poster.webp",
+    "backdrop": "/art/2442560-background.webp",
+    "trailer": "EM12mcTEI88"
+  },
+  {
+    "id": 125988,
+    "type": "tv",
+    "title": "Silo",
+    "year": 2023,
+    "rating": 8.1,
+    "genres": [
+      "Sci-Fi",
+      "Mystery",
+      "Drama"
+    ],
+    "description": "Thousands live in an underground silo. An engineer investigating a death begins to question why no one is allowed to leave.",
+    "cast": [
+      "Rebecca Ferguson",
+      "Shane McRae",
+      "Common"
+    ],
+    "seasons": [
+      1,
+      2,
+      3
+    ],
+    "poster": "/art/14688458-poster.webp",
+    "backdrop": "/art/14688458-background.webp",
+    "trailer": "8ZYhuvIv1pA"
+  },
+  {
+    "id": 222766,
+    "type": "tv",
+    "title": "The Day of the Jackal",
+    "year": 2024,
+    "rating": 8.1,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A British intelligence officer picks up the trail of a contract killer whose ability to disappear has kept him one step ahead.",
+    "cast": [
+      "Eddie Redmayne",
+      "Lashana Lynch",
+      "Eleanor Matsuura"
+    ],
+    "seasons": [
+      1
+    ],
+    "poster": "/art/24053860-poster.webp",
+    "backdrop": "/art/24053860-background.webp",
+    "trailer": "EUb_04MdnMI"
+  },
+  {
+    "id": 71912,
+    "type": "tv",
+    "title": "The Witcher",
+    "year": 2019,
+    "rating": 7.8,
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "description": "A solitary monster hunter, a powerful sorceress and a displaced princess find their destinies tied together on a continent at war.",
+    "cast": [
+      "Freya Allan",
+      "Anya Chalotra",
+      "Eamon Farren"
+    ],
+    "director": "Tomek Baginski",
+    "seasons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "poster": "/art/5180504-poster.webp",
+    "backdrop": "/art/5180504-background.webp",
+    "trailer": "eb90gqGYP9c"
+  },
+  {
+    "id": 19885,
+    "type": "tv",
+    "title": "Sherlock",
+    "year": 2010,
+    "rating": 9,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "In modern London, a consulting detective and a military doctor solve crimes that leave the police baffled.",
+    "cast": [
+      "Benedict Cumberbatch",
+      "Martin Freeman",
+      "Una Stubbs"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "poster": "/art/1475582-poster.webp",
+    "backdrop": "/art/1475582-background.webp",
+    "trailer": "gGqWqGOSTGQ"
+  },
+  {
+    "id": 42009,
+    "type": "tv",
+    "title": "Black Mirror",
+    "year": 2011,
+    "rating": 8.7,
+    "genres": [
+      "Sci-Fi",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "Each standalone story follows an ordinary life changed by technology, from a perfect memory to a public score for every interaction.",
+    "cast": [
+      "Anjana Vasan",
+      "Cristin Milioti",
+      "Jesse Plemons"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "poster": "/art/2085059-poster.webp",
+    "backdrop": "/art/2085059-background.webp",
+    "trailer": "1iqra1ojEvM"
+  },
+  {
+    "id": 1429,
+    "type": "tv",
+    "title": "Attack on Titan",
+    "year": 2013,
+    "rating": 9.1,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "When giants breach the walls of his hometown, a young recruit joins the fight to uncover where they came from.",
+    "cast": [
+      "Jessie James Grelle",
+      "Bryce Papenbrook",
+      "Trina Nishimura"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "poster": "/art/2560140-poster.webp",
+    "backdrop": "/art/2560140-background.webp",
+    "trailer": "HJaUvV9Hwgs"
+  },
+  {
+    "id": 2316,
+    "type": "tv",
+    "title": "The Office",
+    "year": 2005,
+    "rating": 9,
+    "genres": [
+      "Comedy"
+    ],
+    "description": "A documentary crew follows the employees of a Pennsylvania paper company and their relentlessly enthusiastic manager.",
+    "cast": [
+      "Steve Carell",
+      "Jenna Fischer",
+      "John Krasinski"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "poster": "/art/0386676-poster.webp",
+    "backdrop": "/art/0386676-background.webp",
+    "trailer": "9VRpoC4TFMA"
+  },
+  {
+    "id": 1668,
+    "type": "tv",
+    "title": "Friends",
+    "year": 1994,
+    "rating": 8.8,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "description": "Six friends in New York find their way through jobs, relationships and the daily dramas that bring them back to the same coffee shop.",
+    "cast": [
+      "Jennifer Aniston",
+      "Courteney Cox",
+      "Lisa Kudrow"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "poster": "/art/0108778-poster.webp",
+    "backdrop": "/art/0108778-background.webp",
+    "trailer": "H29XSxoKp80"
+  },
+  {
+    "id": 245927,
+    "type": "tv",
+    "title": "Paradise",
+    "year": 2025,
+    "rating": 7.9,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "A Secret Service agent investigating a murder in a secluded community discovers just how much its leaders have kept from him.",
+    "cast": [
+      "Sarah Shahi",
+      "Sterling K. Brown",
+      "Nicole Brydon Bloom"
+    ],
+    "seasons": [
+      1,
+      2
+    ],
+    "poster": "/art/27444205-poster.webp",
+    "backdrop": "/art/27444205-background.webp",
+    "trailer": "QsjSIwQr7yw"
+  },
+  {
+    "id": 76331,
+    "type": "tv",
+    "title": "Succession",
+    "year": 2018,
+    "rating": 8.8,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "The children of a media tycoon jockey for control of the family company as their father's health begins to fail.",
+    "cast": [
+      "Nicholas Braun",
+      "Brian Cox",
+      "Kieran Culkin"
+    ],
+    "seasons": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "poster": "/art/7660850-poster.webp",
+    "backdrop": "/art/7660850-background.webp",
+    "trailer": "ZO-XX1UpsqY"
+  },
+  {
+    "id": 76600,
+    "type": "movie",
+    "title": "Avatar: The Way of Water",
+    "year": 2022,
+    "rating": 7.5,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "Forced to flee their forest home, Jake and Neytiri seek refuge with a clan whose lives revolve around the ocean.",
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver"
+    ],
+    "director": "James Cameron",
+    "runtime": 192,
+    "poster": "/art/1630029-poster.webp",
+    "backdrop": "/art/1630029-background.webp",
+    "trailer": "o5F8MOz_IDw",
+    "imdbId": "tt1630029"
+  },
+  {
+    "id": 438631,
+    "type": "movie",
+    "title": "Dune",
+    "year": 2021,
+    "rating": 8,
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "An heir to a powerful house arrives on Arrakis, the desert planet that produces the most valuable resource in the universe.",
+    "cast": [
+      "Timothée Chalamet",
+      "Rebecca Ferguson",
+      "Zendaya"
+    ],
+    "director": "Denis Villeneuve",
+    "runtime": 155,
+    "poster": "/art/1160419-poster.webp",
+    "backdrop": "/art/1160419-background.webp",
+    "trailer": "w0HgHet0sxg",
+    "imdbId": "tt1160419"
+  },
+  {
+    "id": 27205,
+    "type": "movie",
+    "title": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "genres": [
+      "Adventure",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "A thief who enters dreams takes on the inverse of his usual assignment. He must plant an idea deep in a stranger's mind.",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page"
+    ],
+    "director": "Christopher Nolan",
+    "runtime": 148,
+    "poster": "/art/1375666-poster.webp",
+    "backdrop": "/art/1375666-background.webp",
+    "trailer": "YoHD9XEInc0",
+    "imdbId": "tt1375666"
+  },
+  {
+    "id": 155,
+    "type": "movie",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.1,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "description": "A criminal who calls himself the Joker puts Gotham's new alliance of police, prosecutors and a masked vigilante to the test.",
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart"
+    ],
+    "director": "Christopher Nolan",
+    "runtime": 152,
+    "poster": "/art/0468569-poster.webp",
+    "backdrop": "/art/0468569-background.webp",
+    "trailer": "_PZpmTj1Q8Q",
+    "imdbId": "tt0468569"
+  },
+  {
+    "id": 361743,
+    "type": "movie",
+    "title": "Top Gun: Maverick",
+    "year": 2022,
+    "rating": 8.2,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "description": "A test pilot returns to train an elite class of aviators for a dangerous mission. Among them is the son of his late best friend.",
+    "cast": [
+      "Tom Cruise",
+      "Jennifer Connelly",
+      "Miles Teller"
+    ],
+    "director": "Joseph Kosinski",
+    "runtime": 131,
+    "poster": "/art/1745960-poster.webp",
+    "backdrop": "/art/1745960-background.webp",
+    "trailer": "giXco2jaZ_4",
+    "imdbId": "tt1745960"
+  },
+  {
+    "id": 335984,
+    "type": "movie",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "rating": 8,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "description": "A blade runner finds a long-buried secret that leads him to a former detective who vanished decades earlier.",
+    "cast": [
+      "Harrison Ford",
+      "Ryan Gosling",
+      "Ana de Armas"
+    ],
+    "director": "Denis Villeneuve",
+    "runtime": 164,
+    "poster": "/art/1856101-poster.webp",
+    "backdrop": "/art/1856101-background.webp",
+    "trailer": "geFtxCSz8xI",
+    "imdbId": "tt1856101"
+  },
+  {
+    "id": 603,
+    "type": "movie",
+    "title": "The Matrix",
+    "year": 1999,
+    "rating": 8.7,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "description": "A programmer follows a mysterious stranger out of the reality he knows and into a war against the machines that built it.",
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss"
+    ],
+    "director": "Lana Wachowski",
+    "runtime": 136,
+    "poster": "/art/0133093-poster.webp",
+    "backdrop": "/art/0133093-background.webp",
+    "trailer": "FVI84Dfx2-I",
+    "imdbId": "tt0133093"
+  },
+  {
+    "id": 278,
+    "type": "movie",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "rating": 9.3,
+    "genres": [
+      "Drama"
+    ],
+    "description": "A banker serving a life sentence forms an enduring friendship with a fellow inmate and quietly builds a future of his own.",
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman",
+      "Bob Gunton"
+    ],
+    "director": "Frank Darabont",
+    "runtime": 142,
+    "poster": "/art/0111161-poster.webp",
+    "backdrop": "/art/0111161-background.webp",
+    "trailer": "PLl99DlL6b4",
+    "imdbId": "tt0111161"
+  },
+  {
+    "id": 496243,
+    "type": "movie",
+    "title": "Parasite",
+    "year": 2019,
+    "rating": 8.5,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "description": "One by one, the members of a struggling family find work in the same wealthy household, unaware of what lies beneath it.",
+    "cast": [
+      "Song Kang-ho",
+      "Lee Sun-kyun",
+      "Cho Yeo-jeong"
+    ],
+    "director": "Bong Joon Ho",
+    "runtime": 133,
+    "poster": "/art/6751668-poster.webp",
+    "backdrop": "/art/6751668-background.webp",
+    "trailer": "SEUXfv87Wpk",
+    "imdbId": "tt6751668"
+  },
+  {
+    "id": 299534,
+    "type": "movie",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 8.4,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "The surviving Avengers reunite for one last attempt to bring back the people who disappeared when Thanos snapped his fingers.",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Mark Ruffalo"
+    ],
+    "director": "Anthony Russo",
+    "runtime": 181,
+    "poster": "/art/4154796-poster.webp",
+    "backdrop": "/art/4154796-background.webp",
+    "trailer": "TcMBFSGVi1c",
+    "imdbId": "tt4154796"
+  },
+  {
+    "id": 313369,
+    "type": "movie",
+    "title": "La La Land",
+    "year": 2016,
+    "rating": 8,
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comedy"
+    ],
+    "description": "An aspiring actress and a jazz pianist fall in love as they chase their ambitions across Los Angeles.",
+    "cast": [
+      "Ryan Gosling",
+      "Emma Stone",
+      "Rosemarie DeWitt"
+    ],
+    "director": "Damien Chazelle",
+    "runtime": 129,
+    "poster": "/art/3783958-poster.webp",
+    "backdrop": "/art/3783958-background.webp",
+    "trailer": "Zfy4rGzZDes",
+    "imdbId": "tt3783958"
+  },
+  {
+    "id": 76341,
+    "type": "movie",
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "rating": 8.1,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "A rebel driver flees across a desert with a group of captives and a reluctant ally, pursued by an army of modified vehicles.",
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron",
+      "Nicholas Hoult"
+    ],
+    "director": "George Miller",
+    "runtime": 121,
+    "poster": "/art/1392190-poster.webp",
+    "backdrop": "/art/1392190-background.webp",
+    "trailer": "MonFNCgK4WE",
+    "imdbId": "tt1392190"
+  },
+  {
+    "id": 634649,
+    "type": "movie",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "rating": 8.1,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "Peter Parker asks for a spell to restore his secret identity. Instead, visitors from other universes start arriving in New York.",
+    "cast": [
+      "Tom Holland",
+      "Zendaya",
+      "Benedict Cumberbatch"
+    ],
+    "director": "Jon Watts",
+    "runtime": 148,
+    "poster": "/art/10872600-poster.webp",
+    "backdrop": "/art/10872600-background.webp",
+    "trailer": "JfVOs4VSpmA",
+    "imdbId": "tt10872600"
+  },
+  {
+    "id": 10191,
+    "type": "movie",
+    "title": "How to Train Your Dragon",
+    "year": 2010,
+    "rating": 8.1,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "A young Viking expected to slay dragons secretly befriends an injured one and discovers why their worlds have been at war.",
+    "cast": [
+      "Jay Baruchel",
+      "Gerard Butler",
+      "Christopher Mintz-Plasse"
+    ],
+    "director": "Dean DeBlois",
+    "runtime": 98,
+    "poster": "/art/0892769-poster.webp",
+    "backdrop": "/art/0892769-background.webp",
+    "trailer": "KZtbJ_I9IFM",
+    "imdbId": "tt0892769"
+  },
+  {
+    "id": 653346,
+    "type": "movie",
+    "title": "Kingdom of the Planet of the Apes",
+    "year": 2024,
+    "rating": 6.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "A young ape sets out to rescue his clan and encounters a human whose knowledge challenges everything he has been taught.",
+    "cast": [
+      "Owen Teague",
+      "Freya Allan",
+      "Kevin Durand"
+    ],
+    "director": "Wes Ball",
+    "runtime": 145,
+    "poster": "/art/11389872-poster.webp",
+    "backdrop": "/art/11389872-background.webp",
+    "trailer": "XtFI7SNtVpY",
+    "imdbId": "tt11389872"
+  },
+  {
+    "id": 803796,
+    "type": "movie",
+    "title": "KPop Demon Hunters",
+    "year": 2025,
+    "rating": 7.4,
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Three pop stars protect their fans from supernatural danger until a rival group threatens the secret behind their success.",
+    "cast": [
+      "Arden Cho",
+      "May Hong",
+      "Ji-young Yoo"
+    ],
+    "director": "Chris Appelhans",
+    "runtime": 96,
+    "poster": "/art/14205554-poster.webp",
+    "backdrop": "/art/14205554-background.webp",
+    "trailer": "AzCAwdp1uIQ",
+    "imdbId": "tt14205554"
+  },
+  {
+    "id": 346698,
+    "type": "movie",
+    "title": "Barbie",
+    "year": 2023,
+    "rating": 6.8,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "description": "When strange things start happening in Barbie Land, Barbie and Ken take a trip to the real world to find out why.",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "Issa Rae"
+    ],
+    "director": "Greta Gerwig",
+    "runtime": 114,
+    "poster": "/art/1517268-poster.webp",
+    "backdrop": "/art/1517268-background.webp",
+    "trailer": "pBk4NYhWNMM",
+    "imdbId": "tt1517268"
+  },
+  {
+    "id": 245891,
+    "type": "movie",
+    "title": "John Wick",
+    "year": 2014,
+    "rating": 7.5,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "description": "A retired assassin returns to the underworld after a reckless theft takes away his last connection to his wife.",
+    "cast": [
+      "Keanu Reeves",
+      "Michael Nyqvist",
+      "Alfie Allen"
+    ],
+    "director": "Chad Stahelski",
+    "runtime": 101,
+    "poster": "/art/2911666-poster.webp",
+    "backdrop": "/art/2911666-background.webp",
+    "trailer": "6r0s41Ju5XA",
+    "imdbId": "tt2911666"
+  },
+  {
+    "id": 402431,
+    "type": "movie",
+    "title": "Wicked",
+    "year": 2024,
+    "rating": 7.3,
+    "genres": [
+      "Fantasy",
+      "Musical",
+      "Romance"
+    ],
+    "description": "Two unlikely roommates at a university in Oz become close friends before their paths diverge over the truth about the Wizard.",
+    "cast": [
+      "Cynthia Erivo",
+      "Ariana Grande",
+      "Jeff Goldblum"
+    ],
+    "director": "Jon M. Chu",
+    "runtime": 162,
+    "poster": "/art/1262426-poster.webp",
+    "backdrop": "/art/1262426-background.webp",
+    "trailer": "pqi45Qhq3CI",
+    "imdbId": "tt1262426"
+  },
+  {
+    "id": 1062722,
+    "type": "movie",
+    "title": "Frankenstein",
+    "year": 2025,
+    "rating": 7.4,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "description": "A scientist assembles a living being in his laboratory and soon faces the consequences of abandoning his creation.",
+    "cast": [
+      "Oscar Isaac",
+      "Jacob Elordi",
+      "Christoph Waltz"
+    ],
+    "director": "Guillermo del Toro",
+    "runtime": 150,
+    "poster": "/art/1312221-poster.webp",
+    "backdrop": "/art/1312221-background.webp",
+    "trailer": "9WZllcEgWrM",
+    "imdbId": "tt1312221"
+  },
+  {
+    "id": 1100988,
+    "type": "movie",
+    "title": "28 Years Later",
+    "year": 2025,
+    "rating": 6.6,
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "A father and son leave their island sanctuary for the British mainland, nearly three decades after the outbreak of a deadly virus.",
+    "cast": [
+      "Jodie Comer",
+      "Aaron Taylor-Johnson",
+      "Ralph Fiennes"
+    ],
+    "director": "Danny Boyle",
+    "runtime": 115,
+    "poster": "/art/10548174-poster.webp",
+    "backdrop": "/art/10548174-background.webp",
+    "trailer": "IYGG55qwQZQ",
+    "imdbId": "tt10548174"
+  },
+  {
+    "id": 447332,
+    "type": "movie",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "rating": 7.5,
+    "genres": [
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "description": "A family learns to live in silence on a remote farm where even the smallest sound can attract deadly creatures.",
+    "cast": [
+      "Emily Blunt",
+      "John Krasinski",
+      "Millicent Simmonds"
+    ],
+    "director": "John Krasinski",
+    "runtime": 91,
+    "poster": "/art/6644200-poster.webp",
+    "backdrop": "/art/6644200-background.webp",
+    "trailer": "rqEnM25BsNQ",
+    "imdbId": "tt6644200"
+  },
+  {
+    "id": 872906,
+    "type": "movie",
+    "title": "Jawan",
+    "year": 2023,
+    "rating": 6.9,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "description": "A mysterious man takes control of a Mumbai metro train, drawing a negotiator into his campaign against powerful officials.",
+    "cast": [
+      "Shah Rukh Khan",
+      "Nayanthara",
+      "Vijay Sethupathi"
+    ],
+    "director": "Atlee",
+    "runtime": 169,
+    "poster": "/art/15354916-poster.webp",
+    "backdrop": "/art/15354916-background.webp",
+    "trailer": "MWOlnZSnXJo",
+    "imdbId": "tt15354916"
+  },
+  {
+    "id": 864692,
+    "type": "movie",
+    "title": "Pathaan",
+    "year": 2023,
+    "rating": 5.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "description": "An exiled agent returns to stop a mercenary organization preparing an attack on India.",
+    "cast": [
+      "Shah Rukh Khan",
+      "Deepika Padukone",
+      "John Abraham"
+    ],
+    "director": "Siddharth Anand",
+    "runtime": 146,
+    "poster": "/art/12844910-poster.webp",
+    "backdrop": "/art/12844910-background.webp",
+    "trailer": "yswBxKPFSvA",
+    "imdbId": "tt12844910"
+  },
+  {
+    "id": 579974,
+    "type": "movie",
+    "title": "RRR",
+    "year": 2022,
+    "rating": 7.8,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "A daring rescue sparks a friendship between two men in colonial India, each carrying a secret mission that could turn them into enemies.",
+    "cast": [
+      "N.T. Rama Rao Jr.",
+      "Ram Charan",
+      "Ajay Devgn"
+    ],
+    "director": "S.S. Rajamouli",
+    "runtime": 187,
+    "poster": "/art/8178634-poster.webp",
+    "backdrop": "/art/8178634-background.webp",
+    "trailer": "i4pjiLGUTtk",
+    "imdbId": "tt8178634"
+  },
+  {
+    "id": 20453,
+    "type": "movie",
+    "title": "3 Idiots",
+    "year": 2009,
+    "rating": 8.4,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "Two friends set out to find a missing classmate who challenged everything their engineering college taught them about success.",
+    "cast": [
+      "Aamir Khan",
+      "Madhavan",
+      "Mona Singh"
+    ],
+    "director": "Rajkumar Hirani",
+    "runtime": 171,
+    "poster": "/art/1187043-poster.webp",
+    "backdrop": "/art/1187043-background.webp",
+    "trailer": "zIKu9k50SDo",
+    "imdbId": "tt1187043"
+  },
+  {
+    "id": 1163258,
+    "type": "movie",
+    "title": "12th Fail",
+    "year": 2023,
+    "rating": 8.7,
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "description": "A young man from a rural village moves to Delhi to prepare for one of India's most demanding civil service exams.",
+    "cast": [
+      "Vikrant Massey",
+      "Harish Khanna",
+      "Geeta Agrawal Sharma"
+    ],
+    "director": "Vidhu Vinod Chopra",
+    "runtime": 146,
+    "poster": "/art/23849204-poster.webp",
+    "backdrop": "/art/23849204-background.webp",
+    "trailer": "KjbtuqENvVE",
+    "imdbId": "tt23849204"
+  },
+  {
+    "id": 597,
+    "type": "movie",
+    "title": "Titanic",
+    "year": 1997,
+    "rating": 8,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "description": "A young woman engaged to a wealthy heir meets a traveling artist on the first Atlantic crossing of a celebrated ocean liner.",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Kate Winslet",
+      "Billy Zane"
+    ],
+    "director": "James Cameron",
+    "runtime": 194,
+    "poster": "/art/0120338-poster.webp",
+    "backdrop": "/art/0120338-background.webp",
+    "trailer": "oHY7D7K58BM",
+    "imdbId": "tt0120338"
+  },
+  {
+    "id": 120467,
+    "type": "movie",
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "rating": 8.1,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "description": "A hotel concierge and his trusted lobby boy are drawn into a dispute over a priceless painting in a changing Europe.",
+    "cast": [
+      "Ralph Fiennes",
+      "F. Murray Abraham",
+      "Mathieu Amalric"
+    ],
+    "director": "Wes Anderson",
+    "runtime": 100,
+    "poster": "/art/2278388-poster.webp",
+    "backdrop": "/art/2278388-background.webp",
+    "trailer": "G1jG8HUY4zI",
+    "imdbId": "tt2278388"
+  },
+  {
+    "id": 329,
+    "type": "movie",
+    "title": "Jurassic Park",
+    "year": 1993,
+    "rating": 8.2,
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "description": "Invited to an island theme park populated by living dinosaurs, a group of scientists finds its security systems dangerously fragile.",
+    "cast": [
+      "Sam Neill",
+      "Laura Dern",
+      "Jeff Goldblum"
+    ],
+    "director": "Steven Spielberg",
+    "runtime": 127,
+    "poster": "/art/0107290-poster.webp",
+    "backdrop": "/art/0107290-background.webp",
+    "trailer": "_jKEqDKpJLw",
+    "imdbId": "tt0107290"
+  },
+  {
+    "id": 105,
+    "type": "movie",
+    "title": "Back to the Future",
+    "year": 1985,
+    "rating": 8.5,
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "description": "A teenager travels back to the 1950s in a modified sports car and accidentally gets in the way of his parents' first meeting.",
+    "cast": [
+      "Michael J. Fox",
+      "Christopher Lloyd",
+      "Lea Thompson"
+    ],
+    "director": "Robert Zemeckis",
+    "runtime": 116,
+    "poster": "/art/0088763-poster.webp",
+    "backdrop": "/art/0088763-background.webp",
+    "trailer": "ez6WQ7IX72U",
+    "imdbId": "tt0088763"
+  },
+  {
+    "id": 12445,
+    "type": "movie",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "rating": 8.1,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "description": "Harry, Ron and Hermione return to Hogwarts in search of the last objects that stand between them and the defeat of Voldemort.",
+    "cast": [
+      "Daniel Radcliffe",
+      "Emma Watson",
+      "Rupert Grint"
+    ],
+    "director": "David Yates",
+    "runtime": 130,
+    "poster": "/art/1201607-poster.webp",
+    "backdrop": "/art/1201607-background.webp",
+    "trailer": "kwM3kN8PNOc",
+    "imdbId": "tt1201607"
+  }
+]

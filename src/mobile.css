@@ -1,0 +1,732 @@
+@media (min-width: 1650px) {
+  :root {
+    --count: 7;
+    --wide: 5;
+  }
+  .intro .btn {
+    font-size: 18px;
+    min-height: 57px;
+    padding-inline: 34px;
+  }
+  .intro .circle {
+    width: 54px;
+    height: 54px;
+  }
+}
+@media (min-width: 2200px) {
+  :root {
+    --count: 8;
+    --wide: 6;
+  }
+  .hero .intro {
+    width: 740px;
+  }
+}
+@media (max-width: 1150px) {
+  :root {
+    --count: 5;
+    --wide: 3;
+    --pad: 4vw;
+  }
+  .intro {
+    width: 52%;
+  }
+  .intro p {
+    max-width: 28em;
+  }
+  .intro .title-logo {
+    max-width: 93%;
+  }
+  .hero-inner {
+    padding-bottom: 64px;
+  }
+  nav > a,
+  nav button {
+    padding-inline: 1.24vw;
+  }
+  .tools {
+    gap: 5px;
+  }
+  .meta {
+    font-size: 13px;
+    gap: 10px;
+  }
+  .meta span + span:before {
+    margin-right: 10px;
+  }
+  .btn {
+    font-size: 15px;
+    padding-inline: 22px;
+    min-height: 48px;
+  }
+}
+@media (max-width: 980px) {
+  .brand {
+    font-size: 19px;
+  }
+  nav {
+    font-size: 13px;
+  }
+  .genre-pop {
+    left: -140px;
+  }
+  .tools .icon-btn {
+    width: 38px;
+  }
+  .intro .actions {
+    gap: 10px;
+  }
+  .pager .circle {
+    width: 36px;
+    height: 36px;
+  }
+  .pager {
+    gap: 6px;
+    padding: 5px;
+  }
+  .dots {
+    gap: 1px;
+  }
+  .intro p {
+    max-width: 27em;
+  }
+}
+@media (max-width: 880px) {
+  :root {
+    --count: 4;
+    --gap: 14px;
+    --top: 76px;
+  }
+  .topbar {
+    position: relative;
+    isolation: isolate;
+    border-radius: 99px;
+    margin: 10px calc(var(--pad) - 7px);
+    height: calc(var(--top) - 20px);
+    padding: 0 7px;
+  }
+  .topbar:before {
+    content: '';
+    --glass-tint: #14151c82;
+  }
+  nav {
+    display: none;
+  }
+  .mobile-menu {
+    display: flex;
+    margin-left: 0;
+    margin-right: 8px;
+  }
+  nav.expanded {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    inset: calc(100% + 8px) 0 auto;
+    padding: 10px;
+    align-items: stretch;
+    border-radius: 25px;
+    --glass-tint: #12141cc9;
+    gap: 4px;
+    margin: 0;
+    font-size: 16px;
+  }
+  nav.expanded:before {
+    content: '';
+  }
+  nav.expanded > a,
+  nav.expanded button {
+    padding-inline: 17px;
+  }
+  nav.expanded button {
+    width: 100%;
+  }
+  .nav-genres svg {
+    transform: rotate(-90deg);
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .hero {
+    --height: 520px;
+  }
+  .intro {
+    width: 58%;
+  }
+  .meta .hero-genres {
+    display: none;
+  }
+  .intro .actions .circle {
+    width: 43px;
+    height: 43px;
+  }
+  .intro .btn {
+    font-size: 14px;
+    min-height: 45px;
+    padding-inline: 18px;
+    gap: 8px;
+  }
+  .hero-inner {
+    padding-bottom: 60px;
+  }
+  .hero h1 {
+    margin-block: 15px;
+    height: 75px;
+  }
+  .daily h1 {
+    height: 104px;
+  }
+  .wordmark {
+    font-size: 42px;
+  }
+  .wordmark.long {
+    font-size: 32px;
+  }
+  .intro p {
+    font-size: 14px;
+  }
+  .rail-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .rail-arrow.forward {
+    right: -14px;
+  }
+  .rail-arrow.back {
+    left: -14px;
+  }
+  .filters h2 {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+  footer {
+    gap: 26px;
+    flex-wrap: wrap;
+  }
+  footer small {
+    margin: 0;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --count: 3;
+    --wide: 2;
+    --top: 72px;
+    --pad: 5vw;
+    --gap: 12px;
+  }
+  .hero {
+    --height: 600px;
+    --x: 0%;
+    --y: 42%;
+    height: var(--height);
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+  }
+  .hero-inner {
+    display: block;
+    height: auto;
+    padding-bottom: 24px;
+  }
+  .scene {
+    height: 86%;
+    background: #0b0b10;
+  }
+  .scene img {
+    width: 100%;
+    object-position: center var(--y);
+    mask-image: none;
+  }
+  .scene source + img {
+    object-position: center 20%;
+  }
+  .hero:after {
+    background:
+      linear-gradient(0deg, var(--ink) 0%, #090a0ef5 14%, #090a0edb 36%, #090a0e78 53%, transparent 72%),
+      linear-gradient(180deg, #08090d96 0%, #08090d17 17%, transparent 32%);
+  }
+  .intro {
+    width: 100%;
+    text-align: center;
+  }
+  .intro .eyebrow {
+    display: none;
+  }
+  .daily .eyebrow {
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    margin-bottom: 10px;
+    gap: 7px;
+    text-shadow: 0 1px 6px #000;
+  }
+  .intro h1 {
+    height: 74px;
+    margin: 0 0 12px;
+    justify-content: center;
+  }
+  .daily h1 {
+    height: 82px;
+  }
+  .intro .title-logo,
+  .slide-0 .title-logo {
+    width: auto;
+    max-width: min(88%, 400px);
+    object-position: center;
+  }
+  .slide-1 .title-logo,
+  .slide-4 .title-logo {
+    height: 110%;
+  }
+  .slide-0 .title-logo {
+    margin-left: 7%;
+  }
+  .intro .meta,
+  .pager,
+  .intro .actions {
+    justify-content: center;
+  }
+  .intro p {
+    max-width: 34em;
+    margin: 14px auto 22px;
+    -webkit-line-clamp: 2;
+  }
+  .intro .btn {
+    padding-inline: 22px;
+  }
+  .intro .actions {
+    gap: 12px;
+  }
+  .pager {
+    margin: 16px auto 0;
+    width: fit-content;
+    padding: 1px 8px;
+  }
+  .pager .circle {
+    display: none;
+  }
+  .dots {
+    gap: 0;
+  }
+  .dots button {
+    width: 24px;
+    height: 28px;
+  }
+  .dots button[aria-current='true'] {
+    width: 34px;
+  }
+  .dots button[aria-current='true'] i {
+    width: 22px;
+  }
+  .dots i {
+    width: 6px;
+    height: 6px;
+  }
+  .shelves {
+    padding-top: 0;
+  }
+  .rail-head {
+    margin-bottom: 14px;
+  }
+  .rail-head h2 {
+    gap: 7px;
+  }
+  h2 {
+    font-size: 21px;
+  }
+  .rail {
+    margin-bottom: 28px;
+  }
+  .tools {
+    gap: 2px;
+  }
+  .tools .icon-btn svg {
+    width: 21px;
+    height: 21px;
+  }
+  .news {
+    position: fixed;
+    right: var(--pad);
+    top: var(--top);
+    width: min(90vw, 335px);
+  }
+  .caption {
+    margin-top: 9px;
+  }
+  .caption b {
+    font-size: 14px;
+  }
+  .caption small {
+    font-size: 11px;
+    margin-top: 4px;
+  }
+  .art .rating {
+    top: 6px;
+    left: 6px;
+    font-size: 11px;
+    padding: 4px 6px;
+    gap: 4px;
+  }
+  .art .rating svg {
+    width: 11px;
+    height: 11px;
+  }
+  .quick {
+    width: 27px;
+    height: 27px;
+    top: 6px;
+    right: 6px;
+  }
+  .quick svg {
+    width: 16px;
+    height: 16px;
+  }
+  .page {
+    padding-top: calc(var(--top) + 24px);
+  }
+  .filters,
+  .chips {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .chips button,
+  select {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+  select {
+    padding-right: 32px;
+  }
+  .grid {
+    row-gap: 20px;
+  }
+  .search-box {
+    margin-bottom: 27px;
+    gap: 8px;
+    padding: 5px 4px 5px 15px;
+  }
+  .search-box input {
+    font-size: 16px;
+  }
+  .search-box svg {
+    width: 20px;
+  }
+  .detail-hero > div {
+    padding-inline: 20px;
+  }
+  .detail-body {
+    padding: 20px 20px 2px;
+  }
+  .detail-body .btn {
+    font-size: 14px;
+    min-height: 42px;
+    gap: 6px;
+    padding-inline: 13px;
+  }
+  .detail-body .actions {
+    gap: 8px;
+  }
+  .detail-body .actions .circle {
+    width: 38px;
+    height: 38px;
+  }
+  .detail-body .actions .circle svg {
+    width: 19px;
+    height: 19px;
+  }
+  .detail-body p {
+    font-size: 14px;
+  }
+  .detail-body .rail .wides {
+    --columns: 1.65;
+  }
+  .credits {
+    font-size: 13px;
+  }
+  .credits b {
+    min-width: 60px;
+  }
+  .episode {
+    gap: 12px;
+    padding: 14px 0;
+  }
+  .episode img {
+    width: 76px;
+  }
+  .episode small {
+    display: none;
+  }
+  .player-foot,
+  .player-top {
+    font-size: 13px;
+    padding-left: 14px;
+    gap: 12px;
+  }
+  .player-foot .simple,
+  .player-top .simple {
+    font-size: 12px;
+  }
+  .small .note {
+    padding: 30px 24px;
+  }
+  .toast {
+    bottom: 22px;
+    text-align: center;
+  }
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 13px;
+    padding-block: 30px;
+    gap: 20px;
+  }
+  footer > div {
+    gap: 16px;
+  }
+}
+@media (hover: none) {
+  .rail-arrow {
+    display: none;
+  }
+  .strip {
+    --columns: calc(var(--count) - 0.58);
+    margin-right: calc(0px - var(--pad));
+    padding-right: var(--pad);
+  }
+  .strip.wides {
+    --columns: calc(var(--wide) - 0.3);
+  }
+  .grid .quick {
+    opacity: 1;
+    transform: none;
+  }
+  .detail-body .strip {
+    margin-right: -20px;
+    padding-right: 20px;
+  }
+}
+@media (max-width: 500px) {
+  :root {
+    --count: 2;
+    --wide: 2;
+    --top: 68px;
+  }
+  .mobile-menu {
+    width: 34px;
+    margin-left: -6px;
+    margin-right: 7px;
+  }
+  .mobile-menu svg {
+    width: 21px;
+  }
+  .brand {
+    font-size: 19px;
+  }
+  .tools .icon-btn {
+    width: 34px;
+    height: 38px;
+  }
+  .unread {
+    right: 5px;
+    top: 6px;
+  }
+  .hero {
+    --height: clamp(556px, 140vw, 598px);
+  }
+  .hero-inner {
+    padding-bottom: 20px;
+  }
+  .intro h1 {
+    height: clamp(50px, 14vw, 68px);
+    margin-bottom: 18px;
+  }
+  .daily h1 {
+    height: clamp(66px, 18vw, 80px);
+    margin-bottom: 13px;
+  }
+  .wordmark {
+    font-size: 32px;
+  }
+  .wordmark.long {
+    font-size: 25px;
+  }
+  .slide-1 .title-logo,
+  .slide-4 .title-logo {
+    height: 127%;
+  }
+  .intro p {
+    font-size: 13px;
+    line-height: 1.55;
+    max-width: 350px;
+    margin: 13px auto 19px;
+  }
+  .intro .meta {
+    font-size: 12px;
+  }
+  .rating svg {
+    width: 14px;
+    height: 14px;
+  }
+  .intro .actions {
+    gap: 9px;
+  }
+  .intro .btn {
+    padding: 0 16px;
+    min-height: 43px;
+  }
+  .intro .btn svg {
+    width: 18px;
+    height: 18px;
+  }
+  .intro .actions .circle {
+    width: 41px;
+    height: 41px;
+  }
+  .actions .circle svg {
+    width: 20px;
+    height: 20px;
+  }
+  .rail-head a {
+    font-size: 12px;
+    gap: 2px;
+  }
+  .strip {
+    --columns: 2.42;
+    margin-right: calc(0px - var(--pad));
+    padding-right: var(--pad);
+  }
+  .strip.wides {
+    --columns: 1.5;
+  }
+  .art b {
+    font-size: 13px;
+  }
+  .detail-body .rail h2,
+  .episodes h2 {
+    font-size: 19px;
+  }
+  dialog {
+    width: 95vw;
+    max-width: 95vw;
+    max-height: 94dvh;
+    border-radius: 16px;
+  }
+  .detail-body .actions .btn svg {
+    width: 17px;
+    height: 17px;
+  }
+  .detail-body .actions .btn {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+  .small h2 {
+    font-size: 26px;
+  }
+  .cinema {
+    width: 100vw;
+    max-width: 100vw;
+  }
+}
+@media (max-width: 375px) {
+  .brand {
+    font-size: 16px;
+  }
+  .mobile-menu {
+    margin-right: 3px;
+  }
+  .tools {
+    gap: 0;
+  }
+  .intro .btn {
+    font-size: 13px;
+    padding-inline: 12px;
+    gap: 6px;
+  }
+  .intro .actions {
+    gap: 7px;
+  }
+  .intro p {
+    font-size: 12px;
+  }
+  .detail-body {
+    padding-inline: 14px;
+  }
+  .detail-body .actions .circle {
+    width: 34px;
+    height: 34px;
+  }
+  .detail-hero > div {
+    padding-inline: 14px;
+  }
+  .filters select {
+    font-size: 12px;
+  }
+}
+/* Keep the glass highlights, but avoid compositing a blur for every moving card. */
+@media (pointer: coarse), (max-width: 700px) {
+  .art .rating,
+  .quick {
+    background: linear-gradient(130deg, #22242ceb, #090b10cf);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow:
+      inset 0 1px #ffffff38,
+      inset 0 0 0 1px #ffffff14;
+  }
+  .topbar:before {
+    --frost: saturate(140%) blur(10px);
+  }
+  .card .art {
+    content-visibility: auto;
+  }
+  dialog:not(.cinema)::backdrop {
+    background: #030408c9;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (hover: none) {
+  .peek {
+    display: none;
+  }
+  .card .quick,
+  .art > img {
+    transition: none;
+  }
+}
+/* Low-memory and data-saving devices get a static tint in place of live blur. */
+.lightweight {
+  --frost: none;
+  --glass-shadow: var(--rim), 0 3px 8px #0003;
+}
+.lightweight :is(.topbar, nav, .tools):before,
+.lightweight .pop {
+  --frost: none;
+  --glass-tint: #13151ee0;
+}
+.lightweight :is(.pager, .circle, .btn.secondary) {
+  --glass-tint: #252630b8;
+}
+.lightweight .art .rating,
+.lightweight .quick,
+.lightweight dialog::backdrop {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.lightweight .daily .title-logo {
+  filter: none;
+}
+.lightweight .scene,
+.lightweight .intro,
+.lightweight dialog[open] {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

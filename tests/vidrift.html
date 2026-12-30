@@ -1,0 +1,51 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Local player fixture</title>
+<style>
+  body {
+    background: #090a0e;
+    color: #aaa;
+    display: grid;
+    place-items: center;
+    font: 16px system-ui;
+    height: 95vh;
+  }
+</style>
+Test player
+<script>
+  const parts = location.pathname.split('/')
+  const tmdbId = parts[3]
+  const tracks = [
+    { value: '7', label: 'Japanese' },
+    { value: '2', label: 'English' },
+    { value: parts[5] ? '9' : '3', label: 'Hindi' },
+  ]
+  const sources = [
+    { value: '0', label: 'Original' },
+    { value: '1', label: 'English mix' },
+  ]
+  let audio = '7',
+    source = '0'
+  function report() {
+    parent.postMessage(
+      { type: 'vidrift:state', tmdbId, audios: source === '0' ? tracks : [], audio, source, sources },
+      '*',
+    )
+  }
+  addEventListener('message', (e) => {
+    if (e.source !== parent) return
+    if (e.data.type === 'vidrift:get-state') report()
+    if (e.data.type === 'vidrift:set') {
+      if (e.data.audio === '2') {
+        parent.postMessage(
+          { type: 'vidrift:command-error', tmdbId, field: 'audio', reason: 'click-required' },
+          e.origin,
+        )
+        return
+      }
+      audio = e.data.audio ?? audio
+      source = e.data.source ?? source
+      report()
+    }
+  })
+</script>
